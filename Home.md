@@ -1,7 +1,6 @@
-libfguid is a library for GUID/UUID data types.
+libfguid is a library for the GUID/UUID format.
 
 Project information:
-
 
 * Status: alpha
 * Licence: LGPLv3+
